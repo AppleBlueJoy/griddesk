@@ -20,6 +20,13 @@ nav a:hover,.foot a:hover,.backup:hover{color:#9dcbff}
 .small{font-size:14px;background:#ffffff13;border:1px solid #ffffff61;height:39px;padding:0 19px;border-radius:9px;gap:8px}
 .small svg{width:17px}
 .small:hover,.watch:hover{background:#ffffff26}
+.nav-actions{display:flex;gap:10px;white-space:nowrap}
+.bili{background:#fc699828;border-color:#ffacc57a;padding-inline:15px}
+.bili svg{width:20px;color:#ffacc9}
+.bili:hover{background:#fa609555}
+@media(max-width:1080px){.bili span{display:none}.small.bili{width:39px;padding:0}}
+@media(max-width:760px){.small.bili{width:34px}.nav-actions{gap:7px}}
+@media(max-width:430px){.wrap.nav{gap:8px;width:94%}.nav-actions .small:first-child{padding-inline:8px;gap:5px}}
 #menu{display:none}
 .hero{position:relative;isolation:isolate;display:grid;align-items:center;min-height:clamp(650px,51vw,810px);background:#0a113c;overflow:hidden;color:white}
 .hero picture,.hero picture:after{position:absolute;inset:0;z-index:-1}
@@ -96,7 +103,7 @@ nav{gap:17px;font-size:14px}
 }
 @media(max-width:880px){
 .nav{height:65px;gap:17px}
-.small{margin-left:auto}
+.nav-actions{margin-left:auto}
 #menu{display:grid;gap:6px;width:32px;padding:10px 3px}
 #menu span{height:2px;background:white;width:24px}
 nav{display:none;position:absolute;top:100%;left:0;right:0;background:#090f32;padding:12px 5% 22px}
