@@ -50,3 +50,20 @@ video.addEventListener("ended", () => {
   video.controls = false;
   play.hidden = false;
 });
+
+const chapters = document.querySelector(".chapters");
+chapters.hidden = false;
+const steps = Array.from(chapters.querySelectorAll("button"));
+for (const step of steps) {
+  step.addEventListener("click", () => {
+    video.currentTime = Number(step.dataset.seek);
+    startDemo();
+  });
+}
+video.addEventListener("timeupdate", () => {
+  steps.forEach((step, i) => {
+    const from = Number(step.dataset.seek);
+    const to = i + 1 < steps.length ? Number(steps[i + 1].dataset.seek) : Infinity;
+    step.classList.toggle("active", !video.ended && video.currentTime >= from && video.currentTime < to);
+  });
+});

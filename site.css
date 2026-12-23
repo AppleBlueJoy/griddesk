@@ -142,3 +142,7 @@ h3,summary{font-size:17px}article p,details p{font-size:15px}
 @media(min-width:761px){#caption{display:none}}
 @media(max-width:372px){.brand span{display:none}.primary,.watch{font-size:14px;padding:0 10px}.choices button{font-size:12px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+.chapters:not([hidden]){display:flex;justify-content:center;gap:6px 14px;flex-wrap:wrap;max-width:960px;margin:26px auto 0}
+.chapters button{font-size:14px;padding:7px 10px;border-radius:8px;color:var(--sub);font-variant-numeric:tabular-nums}
+.chapters button:hover,.chapters .active{background:#e4e7ff;color:#493bc2}
+@media(max-width:760px){.chapters:not([hidden]){gap:4px;margin-top:14px}.chapters button{font-size:13px;padding:7px}}

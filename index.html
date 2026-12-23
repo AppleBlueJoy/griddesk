@@ -11,8 +11,8 @@
 <meta property="og:image" content="https://applebluejoy.github.io/griddesk/assets/social.jpg">
 <meta property="og:url" content="https://applebluejoy.github.io/griddesk/">
 <link rel="icon" href="assets/logo.png">
-<link rel="stylesheet" href="site.css">
-<script src="site.js" defer></script>
+<link rel="stylesheet" href="site.css?v=2">
+<script src="site.js?v=2" defer></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" style="position:absolute">
@@ -60,11 +60,18 @@
 </section>
 <section id="demo" class="tint block">
 <div class="wrap">
-<h2>24 秒，看格屿怎么用</h2>
-<p class="lead">拖到屏幕边缘自动收起，鼠标移回就能展开。</p>
+<h2>48 秒，看格屿怎么用</h2>
+<p class="lead">从自定义配色到贴边展开，跟着中文讲解试一遍。</p>
 <div class="movie">
-<video id="video" controls preload="none" playsinline poster="assets/poster.jpg" aria-label="格屿功能演示，带中文字幕的无声动画"><source src="assets/demo.mp4" type="video/mp4"><a href="assets/demo.mp4">打开演示视频</a></video>
+<video id="video" controls preload="none" playsinline poster="assets/poster.jpg" aria-label="格屿功能演示，含中文讲解、字幕与背景音乐"><source src="assets/demo.mp4?v=2" type="video/mp4"><a href="assets/demo.mp4?v=2">打开演示视频</a></video>
 <button id="play" aria-label="播放演示视频" hidden><svg><use href="#tri"/></svg></button>
+</div>
+<div class="chapters" aria-label="跳转到视频章节" hidden>
+<button data-seek="0">00:00　桌面整理</button>
+<button data-seek="11">00:11　拼音搜索</button>
+<button data-seek="17">00:17　背景与配色</button>
+<button data-seek="32">00:32　贴边收起</button>
+<button data-seek="39">00:39　移动与展开</button>
 </div>
 </div>
 </section>
