@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>格屿 GridDesk · Windows 桌面整理工具</title>
+<meta name="description" content="格屿 GridDesk 是一款 Windows 桌面整理工具。用收纳盒和标签整理图标，支持拼音搜索、贴边收起和多屏拖放，桌面文件保留原路径。">
+<meta name="theme-color" content="#070d30">
+<link rel="canonical" href="https://applebluejoy.github.io/griddesk/">
+<meta property="og:title" content="格屿 GridDesk · Windows 桌面整理工具">
+<meta property="og:image" content="https://applebluejoy.github.io/griddesk/assets/social.jpg">
+<meta property="og:url" content="https://applebluejoy.github.io/griddesk/">
+<link rel="icon" href="assets/logo.png">
+<link rel="stylesheet" href="site.css">
+<script src="site.js" defer></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" style="position:absolute">
+<symbol id="windows" viewBox="0 0 24 24"><path fill="currentColor" d="M1 2h10v10H1zM13 2h10v10H13zM1 14h10v10H1zM13 14h10v10H13z"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M4 16v5h16v-5"/></symbol>
+<symbol id="tri" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 4a1 1 0 0 1 1.5-.86l14 8a1 1 0 0 1 0 1.72l-14 8A1 1 0 0 1 6 20Z"/></symbol>
+</svg>
+<header id="top">
+<div class="wrap nav">
+<a href="#top" class="brand"><img src="assets/logo.png" width="34" height="34" alt="">格屿 <span>GridDesk</span></a>
+<nav id="links" aria-label="主导航">
+<a href="#features">功能介绍</a><a href="#demo">视频演示</a><a href="#updates">更新日志</a><a href="#help">常见问题</a><a href="privacy.html">隐私政策</a>
+</nav>
+<a class="small" href="#download"><svg><use href="#arrow"/></svg>下载格屿</a>
+<button id="menu" aria-expanded="false" aria-controls="links" aria-label="导航菜单"><span></span><span></span></button>
+</div>
+</header>
+<main>
+<section class="hero" aria-labelledby="title">
+<picture><source media="(max-width:760px)" srcset="assets/islands.jpg"><img src="assets/horizon.jpg" alt="" fetchpriority="high"></picture>
+<div class="wrap intro">
+<a class="version" href="#updates"><i></i> 新版发布 <b>v1.0.22.0</b><span>›</span></a>
+<h1 id="title">格屿桌面整理</h1>
+<p>把散落的图标收进格子，给桌面留出空间。<br>文件还在原处，随时都能找到。</p>
+<div class="actions">
+<a class="primary" href="https://github.com/AppleBlueJoy/griddesk/releases/download/v1.0.22.0/GridDesk_1.0.22.0_x64_portable.zip"><svg class="win"><use href="#windows"/></svg>下载 Windows 版</a>
+<a class="watch" href="#demo" data-play><svg><use href="#tri"/></svg>观看演示</a>
+</div>
+<div class="spec">Windows 10 / 11<span>·</span>64 位<span>·</span>免安装</div>
+</div>
+<a class="down" href="#features" aria-label="浏览功能"><svg viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></svg></a>
+</section>
+<section class="features wrap block" id="features">
+<h2>按你的习惯，整理桌面</h2>
+<p class="lead">从工作文档到常用应用，给它们各留一格。</p>
+<div class="showcase">
+<div class="choices" aria-label="功能预览">
+<button aria-pressed="true" aria-controls="shot" data-shot="grid"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.6"/><rect x="14" y="3" width="7" height="7" rx="1.6"/><rect x="3" y="14" width="7" height="7" rx="1.6"/><rect x="14" y="14" width="7" height="7" rx="1.6"/></svg><span>分区标签<small>拖入文件，或一键按类型整理。每个收纳盒都有独立标签，还能撤销上次整理。</small></span></button>
+<button aria-pressed="false" aria-controls="shot" data-shot="search"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><span>拼音搜索<small>输入“xm”就能搜到“项目资料”。支持中文、英文、全拼和拼音首字母。</small></span></button>
+<button aria-pressed="false" aria-controls="shot" data-shot="list"><svg viewBox="0 0 24 24"><path d="M8 5h13M8 12h13M8 19h13M3 5h.5M3 12h.5M3 19h.5"/></svg><span>列表视图<small>常用应用看图标，长文件名用列表。每个收纳盒都能单独切换视图。</small></span></button>
+<button aria-pressed="false" aria-controls="shot" data-shot="theme"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0 0 20c2 0 2.5-1.6 1.5-3.2S14 15 16 15h2a4 4 0 0 0 4-4c0-5-5-9-10-9Z"/><circle cx="7" cy="11" r="1"/><circle cx="11" cy="7" r="1"/><circle cx="16" cy="8" r="1"/></svg><span>主题配色<small>独立设置背景、透明度和标签颜色，也可以选一张自己的图片。</small></span></button>
+</div>
+<div class="art"><img id="shot" src="assets/grid.png" width="1112" height="730" alt="格屿的分区与标签界面"></div>
+</div>
+</section>
+<section id="demo" class="tint block">
+<div class="wrap">
+<h2>24 秒，看格屿怎么用</h2>
+<p class="lead">拖到屏幕边缘自动收起，鼠标移回就能展开。</p>
+<div class="movie">
+<video id="video" controls preload="none" playsinline poster="assets/poster.jpg" aria-label="格屿功能演示，带中文字幕的无声动画"><source src="assets/demo.mp4" type="video/mp4"><a href="assets/demo.mp4">打开演示视频</a></video>
+<button id="play" aria-label="播放演示视频" hidden><svg><use href="#tri"/></svg></button>
+</div>
+</div>
+</section>
+<section id="updates" class="wrap block narrow">
+<h2>更新日志</h2>
+<article><div><h3>v1.0.22.0 <em>最新版</em></h3><time datetime="2026-12-23">2026.12.23</time></div><div><h3>启动检查与问题反馈</h3><p>改进开机启动路径及系统禁用状态的识别。托盘新增「Bug 反馈与诊断」，支持导出最近 7 天的本机日志，由你决定是否发送。</p></div></article>
+<article><div><h3>v1.0.21.0</h3><time datetime="2026-12-23">2026.12.23</time></div><div><h3>悬停展开置顶</h3><p>开启「激活时置顶」后，格子展开时自动来到前方。新增应用内隐私政策与独立卸载工具。</p></div></article>
+<article><div><h3>v1.0.20.0</h3><time datetime="2026-12-22">2026.12.22</time></div><div><h3>贴边窄标与固定显示</h3><p>窄标可以独立拖动，展开后格子回到原位。支持固定展开、独立设置和删除格子后按记录恢复图标位置。</p></div></article>
+</section>
+<section id="help" class="block tint">
+<div class="wrap narrow"><h2>常见问题</h2>
+<details><summary>下载后如何运行或更新？</summary><p>完整解压 ZIP 到固定目录，双击 GridDesk.exe 即可运行。更新前请先在托盘退出旧版，再用新版本替换程序。若开启了开机启动，移动程序目录后请重新检查启动项。</p></details>
+<details><summary>收纳后，文件还在桌面目录吗？</summary><p>正常收纳只记录原路径和布局。你仍可从资源管理器的桌面文件夹打开原件。要让图标重新出现在桌面，请右键选择「放回桌面」。重命名或移入回收站会影响实际文件。</p></details>
+<details><summary>支持多屏和自动折叠吗？</summary><p>支持左右、上下排列的多屏桌面。把格子拖至屏幕边缘，移开鼠标即可收起。点右上角的图钉，可以让这个格子保持展开。</p></details>
+<details><summary>如何卸载格屿？</summary><p>从托盘正常退出后，运行便携包里的 uninstall.exe。默认保留本地设置，勾选清理后会删除格屿的布局、日志和缓存。旧版用户如有待恢复的原件，请先备份并联系支持。</p></details>
+<details><summary>遇到问题，如何反馈？</summary><p>右键托盘图标 → Bug 反馈与诊断 → 导出诊断日志 ZIP。检查内容后，可将附件、出现时间和复现步骤发送到 <a href="mailto:862025090@qq.com">862025090@qq.com</a>。格屿不会自动上传日志。</p></details>
+</div></section>
+<section id="download"><div class="wrap obtain">
+<div><h2>下载格屿</h2><p>v1.0.22.0　·　Windows 10 / 11 x64　·　便携版 ZIP</p></div>
+<div><a class="primary" href="https://github.com/AppleBlueJoy/griddesk/releases/download/v1.0.22.0/GridDesk_1.0.22.0_x64_portable.zip"><svg class="win"><use href="#windows"/></svg>下载 Windows 版</a>
+<a class="backup" href="https://github.com/AppleBlueJoy/griddesk/releases/tag/v1.0.22.0">在 GitHub 查看发布详情 ↗</a></div>
+</div></section>
+</main>
+<footer><div class="wrap foot"><a class="brand" href="#top"><img width="27" height="27" src="assets/logo.png" alt="">格屿 <span>GridDesk</span></a><small>© 2026 晖洁app</small><a href="mailto:862025090@qq.com">联系支持</a><a href="privacy.html">隐私政策</a><a href="privacy.html#en" lang="en">Privacy</a></div></footer>
+</body></html>
